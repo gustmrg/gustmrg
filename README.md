@@ -23,6 +23,8 @@ My work lives at the intersection of solid software engineering and **AI-assiste
 
 ### Full-Stack, Systems & Desktop
 
+- 🛡️ **[Warden](https://github.com/gustmrg/warden)** — Self-hosted dependency vulnerability monitor that tracks SBOMs and prioritizes fixes by real-world exploitation risk. Built with **Go**, **React**, **TypeScript**, and **PostgreSQL**.
+
 - 💵 **[BitFinance](https://bitfinance.gustavomiranda.dev/)** ([source](https://github.com/gustmrg/bitfinance)) — Multi-tenant financial management platform built with **.NET**, **React**, and **PostgreSQL**, featuring an installable PWA and a **.NET MCP server** for AI agent integration.
 
 - 🦦 **[Lutra](https://github.com/gustmrg/lutra)** — Self-contained **.NET CLI** for automated PostgreSQL backups on Docker-based Linux servers, with checksums, restore verification, retention policies, and offsite copies.
