@@ -17,7 +17,7 @@ My work lives at the intersection of solid software engineering and **AI-assiste
 
 - 🤖 **[Wisp Bot](https://github.com/gustmrg/wisp-bot)** — Open-source app for assembling a team of specialized AI agents with their own identity, memory, and tools, running locally or on a headless server. Built with **Electron**, **React**, and **TypeScript**.
 
-- 📝 **[DevLog](https://github.com/gustmrg/devlog)** — **Go CLI** for recording daily engineering work from Git, GitHub, Claude Code, and OpenCode sessions, generating Markdown summaries, and serving activity to AI agents over **MCP**.
+- 📝 **[DevLog](https://github.com/gustmrg/devlog)** — Self-hosted personal developer hub for collecting activity from Git, GitHub, Claude Code, and opencode, tracking time and billable earnings, generating CSV/Markdown reports, and exposing an **MCP** endpoint over Tailscale. Built with **Go**, **React**, **TypeScript**, and **SQLite**.
 
 - 🧠 **[Echo](https://github.com/gustmrg/echo)** — Audio-first note-taking app that transcribes recordings and turns them into polished posts, interviews, or structured notes with AI. Built with **React**, **.NET**, **TypeScript**, and **RabbitMQ**.
 
